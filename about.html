@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Afrika Study Bridge</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f9f9f9; line-height: 1.6; color: #333; }
+        
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: #002D62; color: white; }
+        .logo { height: 50px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+        nav ul li a:hover { color: #ff6600; }
+
+        /* Main Section */
+        .about-hero { 
+            height: 60vh; 
+            background: linear-gradient(rgba(0,45,98,0.8), rgba(0,45,98,0.8)), url('https://images.unsplash.com/photo-1523240715632-d984bb4b9156?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .about-content { padding: 80px 15%; background: white; }
+        .about-content h2 { color: #002D62; font-size: 2.5rem; margin-bottom: 20px; }
+        .about-content p { font-size: 1.1rem; margin-bottom: 20px; color: #555; }
+
+        /* Mission/Vision Grid */
+        .mission-vision { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 40px; 
+            padding: 60px 10%; 
+            background: #fff;
+        }
+        .box { 
+            padding: 40px; 
+            border-radius: 15px; 
+            background: #f0f4f8; 
+            border-left: 8px solid #ff6600; 
+        }
+        .box h3 { color: #002D62; margin-bottom: 15px; }
+
+        footer { text-align: center; padding: 40px; background: #002D62; color: white; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <img src="Logo.jpg" alt="ASB Logo" class="logo">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="about-hero">
+        <div>
+            <h1 style="font-size: 3.5rem;">Our Mission is Your Success</h1>
+            <p style="font-size: 1.3rem; margin-top: 10px;">Empowering the next generation of Mozambican leaders.</p>
+        </div>
+    </header>
+
+    <section class="about-content">
+        <h2>Who We Are</h2>
+        <p>Founded with a passion for education, <strong>Afrika Study Bridge (ASB)</strong> is a dedicated student agency based in Mozambique. We understand the challenges students face when trying to access international education, from complex visa paperwork to the high costs of travel.</p>
+        <p>We act as the bridge between your dreams and your destination. By partnering with top-tier international universities, we ensure that talented Mozambican students receive the support they need to thrive abroad.</p>
+    </section>
+
+    <section class="mission-vision">
+        <div class="box">
+            <h3>Our Mission</h3>
+            <p>To simplify the international study process for Mozambican students by providing transparent, reliable, and comprehensive placement services, including full travel support.</p>
+        </div>
+        <div class="box">
+            <h3>Our Vision</h3>
+            <p>To become the leading education bridge in Lusophone Africa, fostering a future where every student has the opportunity to gain global skills and return to develop our nation.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Afrika Study Bridge. Elevating Mozambique through Education.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Afrika Study Bridge</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        body { 
+            background: linear-gradient(rgba(0, 45, 98, 0.8), rgba(0, 45, 98, 0.8)), 
+                        url("background.jpeg"); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 10%; 
+            background: rgba(0,0,0,0.8); 
+        }
+
+        .logo { height: 50px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+
+        .contact-container {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        form { 
+            background: rgba(255, 255, 255, 0.95); 
+            padding: 40px; 
+            border-radius: 15px; 
+            width: 100%; 
+            max-width: 500px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 { color: #002D62; margin-bottom: 20px; text-align: center; }
+        
+        label { display: block; margin-bottom: 5px; color: #333; font-weight: bold; }
+        
+        input, textarea { 
+            width: 100%; 
+            padding: 12px; 
+            margin-bottom: 20px; 
+            border: 1px solid #ccc; 
+            border-radius: 5px; 
+            font-size: 1rem;
+        }
+
+        button { 
+            width: 100%; 
+            padding: 15px; 
+            background: #ff6600; 
+            color: white; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-size: 1.1rem; 
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover { background: #e65c00; transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <img src="Logo.jpg" alt="ASB Logo" class="logo">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-container">
+        <form action="https://formspree.io/f/mlgdyvyn" method="POST">
+            <h2>Send us a Message</h2>
+            
+            <label>Full Name</label>
+            <input type="text" name="name" placeholder="E.g. Armando Santos" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="email@example.com" required>
+
+            <label>Message</label>
+            <textarea name="message" rows="4" placeholder="Tell us which university or service you are interested in..." required></textarea>
+
+            <button type="submit">Send Application</button>
+        </form>
+    </div>
+
+</body>
+</html>

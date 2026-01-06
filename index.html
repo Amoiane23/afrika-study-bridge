@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrika Study Bridge | Home</title>
+    <style>
+        /* Reset margins and ensure the page is 100% height */
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', sans-serif; 
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden; /* Prevents side-scrolling */
+        }
+
+        body { 
+            /* Replace 'background.jpg' with your image file name */
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url("background.jpeg.jpeg"); 
+            
+            /* THIS SECTION MAKES IT FILL THE SCREEN */
+            background-size: cover;        /* Stretches to fill every corner */
+            background-position: center;   /* Keeps the center of the image visible */
+            background-repeat: no-repeat;  /* Prevents the image from tiling */
+            background-attachment: fixed;  /* Keeps background still while scrolling */
+            
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 10%; 
+            background: rgba(0,0,0,0.8); /* Semi-transparent dark bar */
+            width: 100%;
+        }
+
+        .logo { height: 60px; }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+
+        /* The Hero Section fills the remaining screen space */
+        .hero { 
+            flex-grow: 1; /* Takes up all available space below the nav */
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 0 10%; 
+            color: white;
+        }
+
+        h1 { font-size: 3.5rem; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; }
+        p { font-size: 1.4rem; margin-bottom: 30px; max-width: 800px; line-height: 1.5; }
+
+        .btn { 
+            padding: 18px 40px; 
+            background: #ff6600; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            transition: 0.3s; 
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+        }
+
+        .btn:hover { 
+            background: #e65c00; 
+            transform: scale(1.05); 
+        }
+
+        /* Responsive design for mobile */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            p { font-size: 1.1rem; }
+            nav { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <img src="Logo.jpg" alt="ASB Logo" class="logo">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Your Future Without Borders</h1>
+        <p>Connecting Mozambican students to global universities. We handle your registration, visa, and your free university air ticket.</p>
+        <a href="services.html" class="btn">Start Your Journey Today</a>
+    </section>
+
+</body>
+</html>
